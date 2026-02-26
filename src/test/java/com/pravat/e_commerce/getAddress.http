@@ -1,0 +1,11 @@
+POST http://localhost:8080/api/addresses/add
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiJzYW1wbGVAZXhhbXBsZS5jb20iLCJyb2xlIjoiQ1VTVE9NRVIiLCJpYXQiOjE3Njc0NTAyOTMsImV4cCI6MTc2NzQ4NjI5M30.Bpy4PDk0QavBLFp8dZF_8nzv261NSS-i-IMd-XbGM_wOLfAKLhjOG3LRYzl7bFgc
+
+{
+    "street": "123 Main St",
+    "city": "Springfield",
+    "state": "IL",
+    "zipCode": "62701",
+    "country": "USA"
+}

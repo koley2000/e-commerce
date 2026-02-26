@@ -1,0 +1,25 @@
+### Add Product as Customer (should get 403)
+POST http://localhost:8080/api/products/add
+Content-Type: application/json
+Authorization: Bearer YOUR_CUSTOMER_TOKEN_HERE
+
+{
+    "name": "Test Product",
+    "description": "Test Description",
+    "price": 99.99,
+    "category": "Electronics",
+    "stock": 10
+}
+
+### Add Product as Seller (should get 200)
+POST http://localhost:8080/api/products/add
+Content-Type: application/json
+Authorization: Bearer YOUR_SELLER_TOKEN_HERE
+
+{
+    "name": "Test Product",
+    "description": "Test Description",
+    "price": 99.99,
+    "category": "Electronics",
+    "stock": 10
+}

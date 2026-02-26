@@ -1,0 +1,11 @@
+### Update Product (replace YOUR_TOKEN with actual token from login)
+PUT http://localhost:8080/api/products/update?id=YOUR_PRODUCT_ID
+Content-Type: application/json
+Authorization: Bearer YOUR_TOKEN
+
+{
+    "title": "Updated Product Name",
+    "description": "Updated description",
+    "price": 149.99,
+    "inventoryCount": 20
+}
